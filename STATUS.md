@@ -21,5 +21,10 @@ un-parks Goldmine. Leave `wip/big-win-celebration` as is.**
   they go: point the LaunchAgent at `~/Workspace/Other/goldmine`, or add `~/Workspace/Other/.claude/settings.json`.
 - Decide what happens to `wip/big-win-celebration`: finish it, merge it, or drop it.
 
+## Log
+- 2026-11-13: Rosie's old-account check (splash.cash → davegk1). Found nothing tied to the old account: no
+  artifacts, Docs, scheduled tasks, connectors, API keys or remote environments. The LaunchAgent uses the Mac's
+  current Claude Code login.
+
 ## Open items
 - None beyond the above.
