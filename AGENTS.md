@@ -16,5 +16,8 @@ Goldmine is a single-page browser game (`index.html`) with ore and tile sprites 
   Anything for Reminders goes through the Orchestrator.
 
 ## How to work here
+- **No narration (David, 2026-12-02):** don't write lines between tool calls ("Testing…", "Checking…",
+  retries, hypotheses). Work silently. Write to David only when the work is done (one or two plain lines) or when
+  he needs to act or answer (one clear ask). Detail goes in docs. See `~/AI/AGENTS.md`, "Communication style".
 - Tracker: `STATUS.md`.
 - No build step: open `index.html` in a browser.
